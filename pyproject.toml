@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "django-deskcrew"
-version = "1.0.0"
+version = "1.0.1"
 description = "Live chat, AI support chatbot and helpdesk ticketing for Django: the DeskCrew widget as a template tag or middleware, plus a client that turns contact forms into tickets. Free plan."
 readme = "README.md"
 license = { text = "MIT" }
