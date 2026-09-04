@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-deskcrew"
+version = "1.0.0"
+description = "Live chat, AI support chatbot and helpdesk ticketing for Django: the DeskCrew widget as a template tag or middleware, plus a client that turns contact forms into tickets. Free plan."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "DeskCrew", email = "support@deskcrew.io" }]
+requires-python = ">=3.9"
+dependencies = ["Django>=4.2"]
+keywords = ["django", "live chat", "chat widget", "customer support", "helpdesk", "help desk", "support tickets", "ticketing", "ai chatbot", "ai support", "knowledge base", "help center", "contact form", "intercom alternative", "crisp alternative", "tawk.to alternative", "zendesk alternative", "deskcrew"]
+classifiers = [
+  "Framework :: Django",
+  "Framework :: Django :: 4.2",
+  "Framework :: Django :: 5.0",
+  "Framework :: Django :: 5.1",
+  "Framework :: Django :: 5.2",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Communications :: Chat",
+  "Topic :: Office/Business",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Internet :: WWW/HTTP :: Dynamic Content",
+]
+
+[project.urls]
+Homepage = "https://deskcrew.io/integrations/django"
+Documentation = "https://deskcrew.io/board/deskcrew/kb"
+Source = "https://github.com/webmilmind1/django-deskcrew"
+Issues = "https://github.com/webmilmind1/django-deskcrew/issues"
+Changelog = "https://deskcrew.io/board/deskcrew/changelog"
+
+[tool.setuptools.packages.find]
+include = ["deskcrew*"]
