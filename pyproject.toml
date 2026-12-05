@@ -35,8 +35,8 @@ classifiers = [
 [project.urls]
 Homepage = "https://deskcrew.io/integrations/django"
 Documentation = "https://deskcrew.io/board/deskcrew/kb"
-Source = "https://github.com/webmilmind1/django-deskcrew"
-Issues = "https://github.com/webmilmind1/django-deskcrew/issues"
+Source = "https://github.com/deskcrew-io/django-deskcrew"
+Issues = "https://github.com/deskcrew-io/django-deskcrew/issues"
 Changelog = "https://deskcrew.io/board/deskcrew/changelog"
 
 [tool.setuptools.packages.find]
